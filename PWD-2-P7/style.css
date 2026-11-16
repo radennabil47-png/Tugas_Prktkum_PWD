@@ -1,0 +1,39 @@
+body {
+    font-family: "Times New Roman", Times, serif;
+    margin: 20px;
+}
+
+table {
+    border-collapse: separate;
+    border-spacing: 2px;
+    border: 1px solid #888;
+    padding: 2px;
+}
+
+th, td {
+    border: 1px solid #555;
+    padding: 4px 8px;
+    text-align: left;
+    font-size: 18px;
+    font-weight: normal;
+}
+
+/* Kolom kiri atas ("bilangan") */
+th:first-child {
+    background-color: #ffffff;
+}
+
+/* Header angka 1-10 atas dan kiri (Hijau) */
+.header-hijau {
+    background-color: #00ff00;
+}
+
+/* Hasil perkalian bernilai ganjil (Kuning) */
+.ganjil {
+    background-color: #ffff00;
+}
+
+/* Hasil perkalian bernilai genap (Biru Muda / Cyan) */
+.genap {
+    background-color: #00ffff;
+}

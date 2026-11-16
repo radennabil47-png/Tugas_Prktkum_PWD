@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Latihan Pengulangan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h3>1) Bilangan Genap (1 - 10)</h3>
+    <p id="hasil-genap"></p>
+
+    <h3>2) Tabel Perkalian Matrik</h3>
+    <table id="tabel-matrik"></table>
+
+    <script>
+        // Soal 1: Pengulangan 1 sampai 10 (hanya genap)
+        let teksGenap = "";
+        for (let i = 1; i <= 10; i++) {
+            if (i % 2 === 0) {
+                teksGenap += i + " ";
+            }
+        }
+        document.getElementById("hasil-genap").textContent = teksGenap;
+
+        // Soal 2: Tabel Perkalian Matrik
+        const tabel = document.getElementById("tabel-matrik");
+        
+        // Baris Header Atas
+        let barisHeader = "<tr><th>bilangan</th>";
+        for (let col = 1; col <= 10; col++) {
+            barisHeader += `<th class="header-hijau">${col}</th>`;
+        }
+        barisHeader += "</tr>";
+        tabel.innerHTML += barisHeader;
+
+        // Baris Isi Perkalian (1 - 10)
+        for (let row = 1; row <= 10; row++) {
+            let barisIsi = `<tr><td class="header-hijau">${row}</td>`;
+            for (let col = 1; col <= 10; col++) {
+                let hasil = row * col;
+                let kelasWarna = (hasil % 2 !== 0) ? "ganjil" : "genap";
+                barisIsi += `<td class="${kelasWarna}">${hasil}</td>`;
+            }
+            barisIsi += "</tr>";
+            tabel.innerHTML += barisIsi;
+        }
+    </script>
+
+</body>
+</html>
